@@ -1,0 +1,6 @@
+{
+  "name": "Cold Store Manager Pro",
+  "description": "Production-ready Cold Store Management System with advanced inventory, expiry alerts, role-based access, customer loyalty, and full sales reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
